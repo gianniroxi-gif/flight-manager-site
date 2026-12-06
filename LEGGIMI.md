@@ -45,6 +45,7 @@ ogni modifica all'italiano, rigenerare e committare tutti e due.
 
     index.html        italiano
     en/index.html     inglese, generato
+    logbook-digitale-pilota/  guida «logbook digitale», pagina pensata per Google
     styles.css        condiviso
     app.js            selettore di lingua, data di oggi, animazioni
     sitemap.xml       dichiara le due lingue a Google
