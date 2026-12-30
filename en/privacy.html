@@ -29,7 +29,7 @@
     <li><strong>Account:</strong> email address and identifier. Your password is handled by Firebase and we cannot read it.</li>
     <li><strong>Profile:</strong> name, airline, base, role, company email address, municipality and details for the payslip estimate.</li>
     <li><strong>Flights:</strong> dates, times, routes, registrations, number of passengers, remarks and, where the imported data includes them, crew names.</li>
-    <li><strong>Payslip:</strong> duty days, holidays, leave and sick days, deductions and union fee that you enter. Some of this can be particularly sensitive: entering it is optional and it is used only for the estimate.</li>
+    <li><strong>Payslip:</strong> duty days, holidays, leave and sick days, deductions and union fee that you enter. Some of this can be particularly sensitive: entering it is optional and it is used only for the estimate. It is saved in your account so you find it again if you change phone: it is not published and other users cannot see it.</li>
     <li><strong>Certificates:</strong> type, number, dates and notes.</li>
     <li><strong>Shared roster:</strong> only if you import your roster. Only colleagues with whom you have both accepted a connection can see it. Sickness, exam leave and union rest appear as a day off.</li>
     <li><strong>Phone number:</strong> only if you choose to be found by colleagues. We send the server a code derived from the number, not the number.</li>
@@ -64,7 +64,7 @@
   <p>Data is encrypted in transit and on the servers. Database rules let each user read and write only their own data, except for the roster you choose to share.</p>
 
   <h2>7. Deleting your account</h2>
-  <p>You can do this in the app, under Config &gt; Delete account. Your account, profile, flights, payslip data, certificates, shared roster, connections, notifications and phone code are deleted from the database immediately. They cannot be recovered.</p>
+  <p>You can do this in the app, under Config &gt; Delete account, or at the bottom of the subscription screen if you have not subscribed. Your account, profile, flights, payslip data, certificates, shared roster, connections, notifications and phone code are deleted from the database immediately. They cannot be recovered.</p>
   <p>What remains:</p>
   <ul>
     <li>the fact that a device has already used an invitation, with no link to you</li>
