@@ -32,5 +32,6 @@
     <priority>0.8</priority>
   </url>
   <url><loc>https://flight-manager.it/privacy.html</loc><priority>0.2</priority></url>
+  <url><loc>https://flight-manager.it/en/privacy.html</loc><priority>0.2</priority></url>
   <url><loc>https://flight-manager.it/terms.html</loc><priority>0.2</priority></url>
 </urlset>
